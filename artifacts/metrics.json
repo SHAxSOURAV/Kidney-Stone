@@ -1,0 +1,45 @@
+{
+  "model_type": "RandomForestClassifier",
+  "trained_at": "2026-12-18T16:41:51.107591+00:00",
+  "dataset_rows": 400,
+  "train_rows": 300,
+  "test_rows": 100,
+  "cv_5fold": {
+    "accuracy_mean": 0.99,
+    "accuracy_std": 0.0133,
+    "f1_mean": 0.992,
+    "roc_auc_mean": 0.9998
+  },
+  "test": {
+    "accuracy": 1.0,
+    "precision": 1.0,
+    "recall": 1.0,
+    "f1_score": 1.0,
+    "roc_auc": 1.0,
+    "confusion_matrix": [
+      [
+        38,
+        0
+      ],
+      [
+        0,
+        62
+      ]
+    ]
+  },
+  "feature_importances": {
+    "Hemo": 0.2408,
+    "Sc": 0.2006,
+    "Sg": 0.1471,
+    "Rbcc": 0.1103,
+    "Al": 0.1097,
+    "Htn": 0.0716,
+    "Bu": 0.0399,
+    "Sod": 0.0276,
+    "Bp": 0.0135,
+    "Wbcc": 0.0134,
+    "Su": 0.0126,
+    "Pot": 0.0086,
+    "Rbc": 0.0042
+  }
+}
